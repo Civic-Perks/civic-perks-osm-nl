@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.76,"west":5.83,"north":52.77,"east":5.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1099829310",52.76825,5.83334,"","public_transport/platform"],["node/692006593",52.76905,5.83341,"Schansweg","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.07,"west":5.81,"north":51.08,"east":5.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/479125734",51.07005,5.81885,"","amenity/parking"],["node/5980809830",51.07024,5.81902,"TotalEnergies CNG Express","amenity/fuel"]]}

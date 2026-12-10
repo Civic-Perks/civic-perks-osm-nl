@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.14,"west":5.68,"north":52.15,"east":5.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2732041123",52.14677,5.68625,"Oscar Autoverhuur","amenity/car_rental"],["way/1087092525",52.14842,5.68156,"","leisure/pitch"]]}

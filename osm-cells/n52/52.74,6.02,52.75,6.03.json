@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.74,"west":6.02,"north":52.75,"east":6.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/692006365",52.74975,6.02194,"Boomkwekerij","highway/bus_stop"],["way/987828336",52.74992,6.02202,"","public_transport/platform"]]}

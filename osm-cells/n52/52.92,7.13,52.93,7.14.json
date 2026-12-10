@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.92,"west":7.13,"north":52.93,"east":7.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10839570084",52.92275,7.13363,"","amenity/parking"],["way/1165377765",52.9232,7.13821,"Natuurbegraafplaats Laude","landuse/cemetery"]]}

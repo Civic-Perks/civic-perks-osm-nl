@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.39,"west":3.42,"north":51.4,"east":3.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9001782817",51.39009,3.4282,"","amenity/bicycle_parking"],["way/74443630",51.39126,3.4295,"","man_made/groyne"]]}

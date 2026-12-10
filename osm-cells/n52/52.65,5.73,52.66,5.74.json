@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.65,"west":5.73,"north":52.66,"east":5.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/693885242",52.6593,5.73268,"Johannes Postweg","highway/bus_stop"],["way/1035850611",52.65937,5.73279,"","public_transport/platform"]]}

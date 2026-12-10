@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.34,"west":6.21,"north":52.35,"east":6.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/224405239",52.34419,6.21874,"","public_transport/platform"],["node/382406737",52.3442,6.21874,"Broeklanderweg","highway/bus_stop"]]}
