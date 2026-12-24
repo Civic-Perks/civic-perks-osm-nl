@@ -1,0 +1,121 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "NL",
+  "name": "Netherlands"
+ },
+ "at": "2026-12-24T00:02:05Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 81617,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7028,
+   "bytes": 899982,
+   "south": 50.7512,
+   "north": 51.4384
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 6765,
+   "bytes": 899859,
+   "south": 51.4383,
+   "north": 51.5944
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 6777,
+   "bytes": 899761,
+   "south": 51.5943,
+   "north": 51.8176
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 7639,
+   "bytes": 899803,
+   "south": 51.8175,
+   "north": 51.9219
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 7984,
+   "bytes": 899817,
+   "south": 51.9219,
+   "north": 52.0323
+  },
+  {
+   "file": "transport/stops/part-0006.json",
+   "count": 7379,
+   "bytes": 899773,
+   "south": 52.0323,
+   "north": 52.1246
+  },
+  {
+   "file": "transport/stops/part-0007.json",
+   "count": 7632,
+   "bytes": 899770,
+   "south": 52.1246,
+   "north": 52.2488
+  },
+  {
+   "file": "transport/stops/part-0008.json",
+   "count": 8002,
+   "bytes": 899771,
+   "south": 52.2487,
+   "north": 52.3682
+  },
+  {
+   "file": "transport/stops/part-0009.json",
+   "count": 7820,
+   "bytes": 899822,
+   "south": 52.3681,
+   "north": 52.6311
+  },
+  {
+   "file": "transport/stops/part-0010.json",
+   "count": 8331,
+   "bytes": 899817,
+   "south": 52.631,
+   "north": 53.0509
+  },
+  {
+   "file": "transport/stops/part-0011.json",
+   "count": 6260,
+   "bytes": 698741,
+   "south": 53.051,
+   "north": 54.992
+  }
+ ],
+ "bytes": 9696916,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 4778,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1073,
+    "bytes": 900207
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 1128,
+    "bytes": 900495
+   },
+   {
+    "file": "transport/routes/part-0003.json",
+    "count": 1286,
+    "bytes": 900674
+   },
+   {
+    "file": "transport/routes/part-0004.json",
+    "count": 1291,
+    "bytes": 777835
+   }
+  ],
+  "bytes": 3479211,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

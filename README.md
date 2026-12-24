@@ -4,8 +4,9 @@ The named places and the cities of **Netherlands** (NL), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 1,120,453 places in 81 part(s) of this repository
-- 13,393 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 1,120,643 places in 81 part(s) of this repository
+- 13,394 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 81,617 transport stops and 4,778 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **36 cities**, **276 towns** and 13,081 smaller settlements, 13,393 rows in all:
+The cities and towns this repository names — **36 cities**, **276 towns** and 13,082 smaller settlements, 13,394 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
